@@ -1,0 +1,1 @@
+var e=(e,t,n)=>`https://images.unsplash.com/photo-${e}?w=${t}&h=${n}&fit=crop&q=80&auto=format`,t={heroFallback:e(`1611853904829-6d0f4034ce2f`,1600,900),craftPortrait:e(`1634826260499-7d97a6049913`,1200,1200),aboutHero:e(`1622923384269-3136683ed170`,1600,900),aboutStory:e(`1708170236215-b6edcad7f49a`,1200,900)};export{t};

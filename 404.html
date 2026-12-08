@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head><meta name="robots" content="noindex">
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/touma-creation-boutique-front/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>front</title>
+    <!--
+      Content-Security-Policy: blocks script/style/etc. from loading anywhere
+      but these explicit sources, so even a successful XSS injection elsewhere
+      on the site can't execute arbitrary attacker-hosted JS. `connect-src`
+      assumes the API is reverse-proxied under this same origin in production
+      (relative /api paths, same as dev) — point it at the API's real origin
+      instead if it ever moves to its own subdomain.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://connect.facebook.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.facebook.com; object-src 'none'; base-uri 'self'; form-action 'self';"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/touma-creation-boutique-front/assets/index-DGufQPF4.js"></script>
+    <link rel="modulepreload" crossorigin href="/touma-creation-boutique-front/assets/axios-lwPuWzx9.js">
+    <link rel="modulepreload" crossorigin href="/touma-creation-boutique-front/assets/runtime-core.esm-bundler-BUigDgYQ.js">
+    <link rel="modulepreload" crossorigin href="/touma-creation-boutique-front/assets/pinia-CmL1SEnB.js">
+    <link rel="modulepreload" crossorigin href="/touma-creation-boutique-front/assets/createLucideIcon-BznLv8U9.js">
+    <link rel="modulepreload" crossorigin href="/touma-creation-boutique-front/assets/tracking-B0hIdtxA.js">
+    <link rel="stylesheet" crossorigin href="/touma-creation-boutique-front/assets/index-DUSdT3CQ.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
